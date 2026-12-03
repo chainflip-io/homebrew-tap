@@ -1,28 +1,28 @@
 class CfGov < Formula
   desc "Chainflip governance transaction submission tool"
   homepage "https://github.com/chainflip-io/cf-gov-js"
-  version "0.6.0"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/chainflip-io/homebrew-tap/releases/download/cf-gov-v#{version}/cf-gov-darwin-arm64"
-      sha256 "07f1f10a114a48c4dcfc204c02fc4b5519c65bdd06e27f32e0b057783ce035a5"
+      sha256 "36ac7af97c53dcebf0a1b2aa41b14969ae8c425602c0d30acd907210a342f2df"
     end
     on_intel do
       url "https://github.com/chainflip-io/homebrew-tap/releases/download/cf-gov-v#{version}/cf-gov-darwin-x64"
-      sha256 "4d3c575d2d064ff196548ade412f47f36291141b4cb33ddaf45b2a84cb0a70db"
+      sha256 "e9aa2396bb0ce2f338785764afebca52e3f34a50af3c7c39cea12923db66f1f9"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/chainflip-io/homebrew-tap/releases/download/cf-gov-v#{version}/cf-gov-linux-arm64"
-      sha256 "67de647c54429ba59c182158f914bfdaa10023276fef6451f0a6dd4c43e0e8e7"
+      sha256 "8d6ad861668e73ee89b59d612a2748934a161de275431a67d8a361d832d633ef"
     end
     on_intel do
       url "https://github.com/chainflip-io/homebrew-tap/releases/download/cf-gov-v#{version}/cf-gov-linux-x64"
-      sha256 "78a3cc0810717149b26d0cb7861f58aabf063ce554438b59e9b38fdd9f2afc55"
+      sha256 "2d68a6c79d1115c3dad8650f4d5445648d35e2760cc1eede158b34f3cbaf4f4a"
     end
   end
 
